@@ -1,0 +1,997 @@
+
+running 1 test
+test repartition::empty_partition_baseline_bench::empty_partition_baseline_criterion ... Gnuplot not found, using plotters backend
+BENCH_CASE round=1 plan_build_drop/n0016_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/plan_build_drop/n0016_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/plan_build_drop/n0016_interleaved_cyclic_compact_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/plan_build_drop/n0016_interleaved_cyclic_compact_na: Collecting 30 samples in estimated 2.0013 s (33k iterations)
+Benchmarking empty_partition_baseline/plan_build_drop/n0016_interleaved_cyclic_compact_na: Analyzing
+empty_partition_baseline/plan_build_drop/n0016_interleaved_cyclic_compact_na
+                        time:   [60.255 µs 60.363 µs 60.506 µs]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high severe
+BENCH_CASE round=1 stats_loop/n0016_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_loop/n0016_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_loop/n0016_interleaved_cyclic_compact_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_loop/n0016_interleaved_cyclic_compact_na: Collecting 30 samples in estimated 2.0042 s (8790 iterations)
+Benchmarking empty_partition_baseline/stats_loop/n0016_interleaved_cyclic_compact_na: Analyzing
+empty_partition_baseline/stats_loop/n0016_interleaved_cyclic_compact_na
+                        time:   [227.53 µs 227.63 µs 227.73 µs]
+BENCH_CASE round=1 stats_batch/n0016_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_batch/n0016_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_batch/n0016_interleaved_cyclic_compact_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_batch/n0016_interleaved_cyclic_compact_na: Collecting 30 samples in estimated 2.0000 s (11k iterations)
+Benchmarking empty_partition_baseline/stats_batch/n0016_interleaved_cyclic_compact_na: Analyzing
+empty_partition_baseline/stats_batch/n0016_interleaved_cyclic_compact_na
+                        time:   [186.49 µs 186.63 µs 186.77 µs]
+Found 2 outliers among 30 measurements (6.67%)
+  1 (3.33%) low mild
+  1 (3.33%) high mild
+BENCH_CASE round=1 plan_build_drop/n0016_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/plan_build_drop/n0016_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/plan_build_drop/n0016_interleaved_cyclic_full_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/plan_build_drop/n0016_interleaved_cyclic_full_na: Collecting 30 samples in estimated 2.0008 s (33k iterations)
+Benchmarking empty_partition_baseline/plan_build_drop/n0016_interleaved_cyclic_full_na: Analyzing
+empty_partition_baseline/plan_build_drop/n0016_interleaved_cyclic_full_na
+                        time:   [61.378 µs 61.508 µs 61.679 µs]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high severe
+BENCH_CASE round=1 stats_loop/n0016_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_loop/n0016_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_loop/n0016_interleaved_cyclic_full_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_loop/n0016_interleaved_cyclic_full_na: Collecting 30 samples in estimated 2.0019 s (8760 iterations)
+Benchmarking empty_partition_baseline/stats_loop/n0016_interleaved_cyclic_full_na: Analyzing
+empty_partition_baseline/stats_loop/n0016_interleaved_cyclic_full_na
+                        time:   [227.59 µs 227.66 µs 227.74 µs]
+BENCH_CASE round=1 stats_batch/n0016_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_batch/n0016_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_batch/n0016_interleaved_cyclic_full_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_batch/n0016_interleaved_cyclic_full_na: Collecting 30 samples in estimated 2.0040 s (11k iterations)
+Benchmarking empty_partition_baseline/stats_batch/n0016_interleaved_cyclic_full_na: Analyzing
+empty_partition_baseline/stats_batch/n0016_interleaved_cyclic_full_na
+                        time:   [187.05 µs 187.13 µs 187.23 µs]
+BENCH_CASE round=1 execute_coalesce/n0016_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_compact_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_compact_off: Collecting 30 samples in estimated 2.0229 s (1680 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_compact_off: Analyzing
+empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_compact_off
+                        time:   [1.0454 ms 1.0679 ms 1.0932 ms]
+Found 5 outliers among 30 measurements (16.67%)
+  5 (16.67%) high severe
+BENCH_CASE round=1 execute_coalesce/n0016_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_full_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_full_on: Collecting 30 samples in estimated 2.0438 s (1380 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_full_on: Analyzing
+empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_full_on
+                        time:   [1.2742 ms 1.3061 ms 1.3425 ms]
+Found 6 outliers among 30 measurements (20.00%)
+  6 (20.00%) high severe
+BENCH_CASE round=1 execute_coalesce/n0016_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_full_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_full_off: Collecting 30 samples in estimated 2.0322 s (1680 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_full_off: Analyzing
+empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_full_off
+                        time:   [1.0745 ms 1.0993 ms 1.1267 ms]
+Found 4 outliers among 30 measurements (13.33%)
+  4 (13.33%) high mild
+BENCH_CASE round=1 execute_coalesce/n0016_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_compact_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_compact_on: Collecting 30 samples in estimated 2.0031 s (1380 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_compact_on: Analyzing
+empty_partition_baseline/execute_coalesce/n0016_interleaved_cyclic_compact_on
+                        time:   [1.3145 ms 1.3513 ms 1.3950 ms]
+Found 5 outliers among 30 measurements (16.67%)
+  2 (6.67%) high mild
+  3 (10.00%) high severe
+BENCH_CASE round=1 execute_hash16/n0016_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_compact_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_compact_off: Collecting 30 samples in estimated 2.0225 s (450 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_compact_off: Analyzing
+empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_compact_off
+                        time:   [4.2802 ms 4.3960 ms 4.5174 ms]
+BENCH_CASE round=1 execute_hash16/n0016_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_full_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_full_on: Collecting 30 samples in estimated 2.0316 s (420 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_full_on: Analyzing
+empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_full_on
+                        time:   [4.2762 ms 4.3557 ms 4.4436 ms]
+Found 5 outliers among 30 measurements (16.67%)
+  5 (16.67%) high mild
+BENCH_CASE round=1 execute_hash16/n0016_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_full_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_full_off: Collecting 30 samples in estimated 2.1199 s (510 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_full_off: Analyzing
+empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_full_off
+                        time:   [4.0499 ms 4.1339 ms 4.2331 ms]
+Found 5 outliers among 30 measurements (16.67%)
+  3 (10.00%) high mild
+  2 (6.67%) high severe
+BENCH_CASE round=1 execute_hash16/n0016_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_compact_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_compact_on: Collecting 30 samples in estimated 2.0237 s (450 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_compact_on: Analyzing
+empty_partition_baseline/execute_hash16/n0016_interleaved_cyclic_compact_on
+                        time:   [4.4279 ms 4.5192 ms 4.6251 ms]
+Found 2 outliers among 30 measurements (6.67%)
+  1 (3.33%) high mild
+  1 (3.33%) high severe
+BENCH_CASE round=1 execute_range_n/n0016_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_compact_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_compact_off: Collecting 30 samples in estimated 2.0404 s (660 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_compact_off: Analyzing
+empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_compact_off
+                        time:   [2.6776 ms 2.7590 ms 2.8550 ms]
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high mild
+BENCH_CASE round=1 execute_range_n/n0016_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_full_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_full_on: Collecting 30 samples in estimated 2.0175 s (630 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_full_on: Analyzing
+empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_full_on
+                        time:   [2.8344 ms 2.8883 ms 2.9494 ms]
+Found 5 outliers among 30 measurements (16.67%)
+  1 (3.33%) high mild
+  4 (13.33%) high severe
+BENCH_CASE round=1 execute_range_n/n0016_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_full_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_full_off: Collecting 30 samples in estimated 2.0796 s (750 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_full_off: Analyzing
+empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_full_off
+                        time:   [2.5913 ms 2.6672 ms 2.7589 ms]
+Found 7 outliers among 30 measurements (23.33%)
+  1 (3.33%) high mild
+  6 (20.00%) high severe
+BENCH_CASE round=1 execute_range_n/n0016_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_compact_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_compact_on: Collecting 30 samples in estimated 2.0039 s (630 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_compact_on: Analyzing
+empty_partition_baseline/execute_range_n/n0016_interleaved_cyclic_compact_on
+                        time:   [2.9144 ms 2.9858 ms 3.0673 ms]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high mild
+BENCH_CASE round=1 plan_build_drop/n0160_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/plan_build_drop/n0160_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/plan_build_drop/n0160_interleaved_cyclic_compact_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/plan_build_drop/n0160_interleaved_cyclic_compact_na: Collecting 30 samples in estimated 2.0012 s (31k iterations)
+Benchmarking empty_partition_baseline/plan_build_drop/n0160_interleaved_cyclic_compact_na: Analyzing
+empty_partition_baseline/plan_build_drop/n0160_interleaved_cyclic_compact_na
+                        time:   [63.237 µs 63.395 µs 63.603 µs]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high severe
+BENCH_CASE round=1 stats_loop/n0160_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_loop/n0160_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_loop/n0160_interleaved_cyclic_compact_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_loop/n0160_interleaved_cyclic_compact_na: Collecting 30 samples in estimated 2.0057 s (8760 iterations)
+Benchmarking empty_partition_baseline/stats_loop/n0160_interleaved_cyclic_compact_na: Analyzing
+empty_partition_baseline/stats_loop/n0160_interleaved_cyclic_compact_na
+                        time:   [228.35 µs 228.92 µs 229.64 µs]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high severe
+BENCH_CASE round=1 stats_batch/n0160_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_batch/n0160_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_batch/n0160_interleaved_cyclic_compact_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_batch/n0160_interleaved_cyclic_compact_na: Collecting 30 samples in estimated 2.0020 s (10k iterations)
+Benchmarking empty_partition_baseline/stats_batch/n0160_interleaved_cyclic_compact_na: Analyzing
+empty_partition_baseline/stats_batch/n0160_interleaved_cyclic_compact_na
+                        time:   [190.60 µs 191.13 µs 191.84 µs]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high severe
+BENCH_CASE round=1 plan_build_drop/n0160_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/plan_build_drop/n0160_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/plan_build_drop/n0160_interleaved_cyclic_full_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/plan_build_drop/n0160_interleaved_cyclic_full_na: Collecting 30 samples in estimated 2.0034 s (15k iterations)
+Benchmarking empty_partition_baseline/plan_build_drop/n0160_interleaved_cyclic_full_na: Analyzing
+empty_partition_baseline/plan_build_drop/n0160_interleaved_cyclic_full_na
+                        time:   [129.38 µs 129.69 µs 130.09 µs]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high severe
+BENCH_CASE round=1 stats_loop/n0160_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_loop/n0160_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_loop/n0160_interleaved_cyclic_full_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_loop/n0160_interleaved_cyclic_full_na: Collecting 30 samples in estimated 2.0202 s (2340 iterations)
+Benchmarking empty_partition_baseline/stats_loop/n0160_interleaved_cyclic_full_na: Analyzing
+empty_partition_baseline/stats_loop/n0160_interleaved_cyclic_full_na
+                        time:   [859.44 µs 861.33 µs 863.64 µs]
+Found 3 outliers among 30 measurements (10.00%)
+  1 (3.33%) high mild
+  2 (6.67%) high severe
+BENCH_CASE round=1 stats_batch/n0160_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_batch/n0160_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_batch/n0160_interleaved_cyclic_full_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_batch/n0160_interleaved_cyclic_full_na: Collecting 30 samples in estimated 2.0065 s (9210 iterations)
+Benchmarking empty_partition_baseline/stats_batch/n0160_interleaved_cyclic_full_na: Analyzing
+empty_partition_baseline/stats_batch/n0160_interleaved_cyclic_full_na
+                        time:   [216.12 µs 216.29 µs 216.46 µs]
+BENCH_CASE round=1 execute_coalesce/n0160_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_compact_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_compact_off: Collecting 30 samples in estimated 2.0134 s (1590 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_compact_off: Analyzing
+empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_compact_off
+                        time:   [1.0834 ms 1.1083 ms 1.1356 ms]
+Found 3 outliers among 30 measurements (10.00%)
+  1 (3.33%) high mild
+  2 (6.67%) high severe
+BENCH_CASE round=1 execute_coalesce/n0160_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_full_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_full_on: Collecting 30 samples in estimated 2.0422 s (1290 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_full_on: Analyzing
+empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_full_on
+                        time:   [1.3690 ms 1.3987 ms 1.4318 ms]
+Found 7 outliers among 30 measurements (23.33%)
+  1 (3.33%) high mild
+  6 (20.00%) high severe
+BENCH_CASE round=1 execute_coalesce/n0160_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_full_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_full_off: Collecting 30 samples in estimated 2.0489 s (600 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_full_off: Analyzing
+empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_full_off
+                        time:   [3.0893 ms 3.1486 ms 3.2154 ms]
+Found 5 outliers among 30 measurements (16.67%)
+  1 (3.33%) high mild
+  4 (13.33%) high severe
+BENCH_CASE round=1 execute_coalesce/n0160_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_compact_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_compact_on: Collecting 30 samples in estimated 2.0078 s (1350 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_compact_on: Analyzing
+empty_partition_baseline/execute_coalesce/n0160_interleaved_cyclic_compact_on
+                        time:   [1.3148 ms 1.3436 ms 1.3773 ms]
+Found 6 outliers among 30 measurements (20.00%)
+  1 (3.33%) high mild
+  5 (16.67%) high severe
+BENCH_CASE round=1 execute_hash16/n0160_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_compact_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_compact_off: Collecting 30 samples in estimated 2.0319 s (480 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_compact_off: Analyzing
+empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_compact_off
+                        time:   [4.1034 ms 4.1899 ms 4.2819 ms]
+BENCH_CASE round=1 execute_hash16/n0160_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_full_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_full_on: Collecting 30 samples in estimated 2.1261 s (450 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_full_on: Analyzing
+empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_full_on
+                        time:   [4.4312 ms 4.5225 ms 4.6222 ms]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high mild
+BENCH_CASE round=1 execute_hash16/n0160_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_full_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_full_off: Collecting 30 samples in estimated 2.3935 s (180 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_full_off: Analyzing
+empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_full_off
+                        time:   [12.680 ms 12.853 ms 13.038 ms]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high mild
+BENCH_CASE round=1 execute_hash16/n0160_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_compact_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_compact_on: Collecting 30 samples in estimated 2.0796 s (450 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_compact_on: Analyzing
+empty_partition_baseline/execute_hash16/n0160_interleaved_cyclic_compact_on
+                        time:   [4.4308 ms 4.5322 ms 4.6522 ms]
+Found 5 outliers among 30 measurements (16.67%)
+  3 (10.00%) high mild
+  2 (6.67%) high severe
+BENCH_CASE round=1 execute_range_n/n0160_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_compact_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_compact_off: Collecting 30 samples in estimated 2.1741 s (270 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_compact_off: Analyzing
+empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_compact_off
+                        time:   [7.3087 ms 7.4294 ms 7.5714 ms]
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high mild
+BENCH_CASE round=1 execute_range_n/n0160_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_full_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_full_on: Collecting 30 samples in estimated 2.2418 s (270 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_full_on: Analyzing
+empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_full_on
+                        time:   [7.6592 ms 7.7965 ms 7.9310 ms]
+BENCH_CASE round=1 execute_range_n/n0160_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_full_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_full_off: Collecting 30 samples in estimated 2.3871 s (60 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_full_off: Analyzing
+empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_full_off
+                        time:   [39.175 ms 39.820 ms 40.591 ms]
+Found 2 outliers among 30 measurements (6.67%)
+  1 (3.33%) high mild
+  1 (3.33%) high severe
+BENCH_CASE round=1 execute_range_n/n0160_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_compact_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_compact_on: Collecting 30 samples in estimated 2.1834 s (270 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_compact_on: Analyzing
+empty_partition_baseline/execute_range_n/n0160_interleaved_cyclic_compact_on
+                        time:   [7.4768 ms 7.6458 ms 7.8457 ms]
+Found 2 outliers among 30 measurements (6.67%)
+  1 (3.33%) high mild
+  1 (3.33%) high severe
+BENCH_CASE round=1 plan_build_drop/n0800_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/plan_build_drop/n0800_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/plan_build_drop/n0800_interleaved_cyclic_compact_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/plan_build_drop/n0800_interleaved_cyclic_compact_na: Collecting 30 samples in estimated 2.0002 s (32k iterations)
+Benchmarking empty_partition_baseline/plan_build_drop/n0800_interleaved_cyclic_compact_na: Analyzing
+empty_partition_baseline/plan_build_drop/n0800_interleaved_cyclic_compact_na
+                        time:   [62.983 µs 63.132 µs 63.325 µs]
+Found 3 outliers among 30 measurements (10.00%)
+  1 (3.33%) high mild
+  2 (6.67%) high severe
+BENCH_CASE round=1 stats_loop/n0800_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_loop/n0800_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_loop/n0800_interleaved_cyclic_compact_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_loop/n0800_interleaved_cyclic_compact_na: Collecting 30 samples in estimated 2.0054 s (8760 iterations)
+Benchmarking empty_partition_baseline/stats_loop/n0800_interleaved_cyclic_compact_na: Analyzing
+empty_partition_baseline/stats_loop/n0800_interleaved_cyclic_compact_na
+                        time:   [228.25 µs 228.75 µs 229.37 µs]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high severe
+BENCH_CASE round=1 stats_batch/n0800_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_batch/n0800_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_batch/n0800_interleaved_cyclic_compact_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_batch/n0800_interleaved_cyclic_compact_na: Collecting 30 samples in estimated 2.0002 s (10k iterations)
+Benchmarking empty_partition_baseline/stats_batch/n0800_interleaved_cyclic_compact_na: Analyzing
+empty_partition_baseline/stats_batch/n0800_interleaved_cyclic_compact_na
+                        time:   [190.19 µs 190.64 µs 191.26 µs]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high severe
+BENCH_CASE round=1 plan_build_drop/n0800_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/plan_build_drop/n0800_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/plan_build_drop/n0800_interleaved_cyclic_full_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/plan_build_drop/n0800_interleaved_cyclic_full_na: Collecting 30 samples in estimated 2.0036 s (4770 iterations)
+Benchmarking empty_partition_baseline/plan_build_drop/n0800_interleaved_cyclic_full_na: Analyzing
+empty_partition_baseline/plan_build_drop/n0800_interleaved_cyclic_full_na
+                        time:   [417.53 µs 417.83 µs 418.25 µs]
+Found 2 outliers among 30 measurements (6.67%)
+  1 (3.33%) high mild
+  1 (3.33%) high severe
+BENCH_CASE round=1 stats_loop/n0800_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_loop/n0800_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_loop/n0800_interleaved_cyclic_full_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_loop/n0800_interleaved_cyclic_full_na: Collecting 30 samples in estimated 2.1107 s (510 iterations)
+Benchmarking empty_partition_baseline/stats_loop/n0800_interleaved_cyclic_full_na: Analyzing
+empty_partition_baseline/stats_loop/n0800_interleaved_cyclic_full_na
+                        time:   [3.8621 ms 3.9095 ms 3.9598 ms]
+BENCH_CASE round=1 stats_batch/n0800_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_batch/n0800_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_batch/n0800_interleaved_cyclic_full_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_batch/n0800_interleaved_cyclic_full_na: Collecting 30 samples in estimated 2.0050 s (6990 iterations)
+Benchmarking empty_partition_baseline/stats_batch/n0800_interleaved_cyclic_full_na: Analyzing
+empty_partition_baseline/stats_batch/n0800_interleaved_cyclic_full_na
+                        time:   [285.05 µs 285.24 µs 285.43 µs]
+BENCH_CASE round=1 execute_coalesce/n0800_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_compact_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_compact_off: Collecting 30 samples in estimated 2.0027 s (1620 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_compact_off: Analyzing
+empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_compact_off
+                        time:   [1.0860 ms 1.1199 ms 1.1607 ms]
+Found 4 outliers among 30 measurements (13.33%)
+  2 (6.67%) high mild
+  2 (6.67%) high severe
+BENCH_CASE round=1 execute_coalesce/n0800_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_full_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_full_on: Collecting 30 samples in estimated 2.0076 s (960 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_full_on: Analyzing
+empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_full_on
+                        time:   [1.6623 ms 1.6932 ms 1.7293 ms]
+Found 6 outliers among 30 measurements (20.00%)
+  1 (3.33%) high mild
+  5 (16.67%) high severe
+BENCH_CASE round=1 execute_coalesce/n0800_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_full_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_full_off: Collecting 30 samples in estimated 2.1300 s (150 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_full_off: Analyzing
+empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_full_off
+                        time:   [13.002 ms 13.160 ms 13.343 ms]
+Found 3 outliers among 30 measurements (10.00%)
+  3 (10.00%) high mild
+BENCH_CASE round=1 execute_coalesce/n0800_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_compact_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_compact_on: Collecting 30 samples in estimated 2.0286 s (1410 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_compact_on: Analyzing
+empty_partition_baseline/execute_coalesce/n0800_interleaved_cyclic_compact_on
+                        time:   [1.2999 ms 1.3286 ms 1.3623 ms]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high mild
+BENCH_CASE round=1 execute_hash16/n0800_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_compact_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_compact_off: Collecting 30 samples in estimated 2.0290 s (450 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_compact_off: Analyzing
+empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_compact_off
+                        time:   [4.0066 ms 4.0713 ms 4.1387 ms]
+BENCH_CASE round=1 execute_hash16/n0800_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_full_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_full_on: Collecting 30 samples in estimated 2.0374 s (390 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_full_on: Analyzing
+empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_full_on
+                        time:   [4.7454 ms 4.8158 ms 4.8925 ms]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high mild
+BENCH_CASE round=1 execute_hash16/n0800_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_full_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_full_off: Collecting 30 samples in estimated 3.8650 s (60 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_full_off: Analyzing
+empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_full_off
+                        time:   [59.231 ms 59.617 ms 60.031 ms]
+Found 3 outliers among 30 measurements (10.00%)
+  1 (3.33%) low mild
+  2 (6.67%) high mild
+BENCH_CASE round=1 execute_hash16/n0800_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_compact_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_compact_on: Collecting 30 samples in estimated 2.0290 s (450 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_compact_on: Analyzing
+empty_partition_baseline/execute_hash16/n0800_interleaved_cyclic_compact_on
+                        time:   [4.3905 ms 4.4813 ms 4.5835 ms]
+Found 3 outliers among 30 measurements (10.00%)
+  3 (10.00%) high mild
+BENCH_CASE round=1 execute_range_n/n0800_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_compact_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_compact_off: Collecting 30 samples in estimated 2.5402 s (90 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_compact_off: Analyzing
+empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_compact_off
+                        time:   [27.415 ms 27.709 ms 28.031 ms]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high mild
+BENCH_CASE round=1 execute_range_n/n0800_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_full_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_full_on: Collecting 30 samples in estimated 2.5792 s (90 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_full_on: Analyzing
+empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_full_on
+                        time:   [28.121 ms 28.415 ms 28.750 ms]
+Found 2 outliers among 30 measurements (6.67%)
+  1 (3.33%) high mild
+  1 (3.33%) high severe
+BENCH_CASE round=1 execute_range_n/n0800_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_full_off: Warming up for 500.00 ms
+
+Warning: Unable to complete 30 samples in 2.0s. You may wish to increase target time to 31.3s, or reduce sample count to 10.
+Benchmarking empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_full_off: Collecting 30 samples in estimated 31.297 s (30 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_full_off: Analyzing
+empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_full_off
+                        time:   [838.78 ms 845.98 ms 853.36 ms]
+BENCH_CASE round=1 execute_range_n/n0800_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_compact_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_compact_on: Collecting 30 samples in estimated 2.5829 s (90 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_compact_on: Analyzing
+empty_partition_baseline/execute_range_n/n0800_interleaved_cyclic_compact_on
+                        time:   [27.098 ms 27.412 ms 27.760 ms]
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high mild
+BENCH_CASE round=1 plan_build_drop/n1600_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_interleaved_cyclic_compact_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_interleaved_cyclic_compact_na: Collecting 30 samples in estimated 2.0014 s (32k iterations)
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_interleaved_cyclic_compact_na: Analyzing
+empty_partition_baseline/plan_build_drop/n1600_interleaved_cyclic_compact_na
+                        time:   [62.652 µs 62.823 µs 63.046 µs]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high severe
+BENCH_CASE round=1 stats_loop/n1600_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_loop/n1600_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_loop/n1600_interleaved_cyclic_compact_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_loop/n1600_interleaved_cyclic_compact_na: Collecting 30 samples in estimated 2.0063 s (8700 iterations)
+Benchmarking empty_partition_baseline/stats_loop/n1600_interleaved_cyclic_compact_na: Analyzing
+empty_partition_baseline/stats_loop/n1600_interleaved_cyclic_compact_na
+                        time:   [229.92 µs 230.50 µs 231.26 µs]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high severe
+BENCH_CASE round=1 stats_batch/n1600_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_batch/n1600_interleaved_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_batch/n1600_interleaved_cyclic_compact_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_batch/n1600_interleaved_cyclic_compact_na: Collecting 30 samples in estimated 2.0047 s (10k iterations)
+Benchmarking empty_partition_baseline/stats_batch/n1600_interleaved_cyclic_compact_na: Analyzing
+empty_partition_baseline/stats_batch/n1600_interleaved_cyclic_compact_na
+                        time:   [189.18 µs 189.70 µs 190.37 µs]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high severe
+BENCH_CASE round=1 plan_build_drop/n1600_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_interleaved_cyclic_full_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_interleaved_cyclic_full_na: Collecting 30 samples in estimated 2.0078 s (2670 iterations)
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_interleaved_cyclic_full_na: Analyzing
+empty_partition_baseline/plan_build_drop/n1600_interleaved_cyclic_full_na
+                        time:   [746.23 µs 748.01 µs 750.10 µs]
+Found 3 outliers among 30 measurements (10.00%)
+  3 (10.00%) high severe
+BENCH_CASE round=1 stats_loop/n1600_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_loop/n1600_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_loop/n1600_interleaved_cyclic_full_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_loop/n1600_interleaved_cyclic_full_na: Collecting 30 samples in estimated 2.2024 s (240 iterations)
+Benchmarking empty_partition_baseline/stats_loop/n1600_interleaved_cyclic_full_na: Analyzing
+empty_partition_baseline/stats_loop/n1600_interleaved_cyclic_full_na
+                        time:   [8.9646 ms 9.0304 ms 9.0931 ms]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) low mild
+BENCH_CASE round=1 stats_batch/n1600_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_batch/n1600_interleaved_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_batch/n1600_interleaved_cyclic_full_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_batch/n1600_interleaved_cyclic_full_na: Collecting 30 samples in estimated 2.0098 s (5400 iterations)
+Benchmarking empty_partition_baseline/stats_batch/n1600_interleaved_cyclic_full_na: Analyzing
+empty_partition_baseline/stats_batch/n1600_interleaved_cyclic_full_na
+                        time:   [369.42 µs 369.96 µs 370.59 µs]
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high mild
+BENCH_CASE round=1 execute_coalesce/n1600_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_compact_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_compact_off: Collecting 30 samples in estimated 2.0095 s (1620 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_compact_off: Analyzing
+empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_compact_off
+                        time:   [1.0865 ms 1.1127 ms 1.1420 ms]
+Found 7 outliers among 30 measurements (23.33%)
+  2 (6.67%) high mild
+  5 (16.67%) high severe
+BENCH_CASE round=1 execute_coalesce/n1600_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_full_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_full_on: Collecting 30 samples in estimated 2.0081 s (750 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_full_on: Analyzing
+empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_full_on
+                        time:   [2.0461 ms 2.0944 ms 2.1503 ms]
+Found 6 outliers among 30 measurements (20.00%)
+  2 (6.67%) high mild
+  4 (13.33%) high severe
+BENCH_CASE round=1 execute_coalesce/n1600_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_full_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_full_off: Collecting 30 samples in estimated 2.6718 s (90 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_full_off: Analyzing
+empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_full_off
+                        time:   [27.559 ms 27.936 ms 28.367 ms]
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high severe
+BENCH_CASE round=1 execute_coalesce/n1600_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_compact_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_compact_on: Collecting 30 samples in estimated 2.0091 s (1380 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_compact_on: Analyzing
+empty_partition_baseline/execute_coalesce/n1600_interleaved_cyclic_compact_on
+                        time:   [1.2917 ms 1.3212 ms 1.3564 ms]
+Found 5 outliers among 30 measurements (16.67%)
+  2 (6.67%) high mild
+  3 (10.00%) high severe
+BENCH_CASE round=1 execute_hash16/n1600_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_compact_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_compact_off: Collecting 30 samples in estimated 2.0507 s (510 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_compact_off: Analyzing
+empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_compact_off
+                        time:   [3.5521 ms 3.6252 ms 3.7215 ms]
+Found 5 outliers among 30 measurements (16.67%)
+  1 (3.33%) high mild
+  4 (13.33%) high severe
+BENCH_CASE round=1 execute_hash16/n1600_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_full_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_full_on: Collecting 30 samples in estimated 2.1120 s (390 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_full_on: Analyzing
+empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_full_on
+                        time:   [4.7075 ms 4.7865 ms 4.8757 ms]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high mild
+BENCH_CASE round=1 execute_hash16/n1600_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_full_off: Warming up for 500.00 ms
+
+Warning: Unable to complete 30 samples in 2.0s. You may wish to increase target time to 4.0s, or reduce sample count to 10.
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_full_off: Collecting 30 samples in estimated 4.0128 s (30 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_full_off: Analyzing
+empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_full_off
+                        time:   [129.11 ms 129.93 ms 130.84 ms]
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high mild
+BENCH_CASE round=1 execute_hash16/n1600_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_compact_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_compact_on: Collecting 30 samples in estimated 2.0807 s (510 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_compact_on: Analyzing
+empty_partition_baseline/execute_hash16/n1600_interleaved_cyclic_compact_on
+                        time:   [3.7930 ms 3.8612 ms 3.9346 ms]
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high mild
+BENCH_CASE round=1 execute_range_n/n1600_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_compact_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_compact_off: Collecting 30 samples in estimated 3.2258 s (60 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_compact_off: Analyzing
+empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_compact_off
+                        time:   [52.428 ms 52.882 ms 53.422 ms]
+Found 4 outliers among 30 measurements (13.33%)
+  3 (10.00%) high mild
+  1 (3.33%) high severe
+BENCH_CASE round=1 execute_range_n/n1600_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_full_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_full_on: Collecting 30 samples in estimated 3.3195 s (60 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_full_on: Analyzing
+empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_full_on
+                        time:   [53.660 ms 54.083 ms 54.580 ms]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high mild
+BENCH_CASE round=1 execute_range_n/n1600_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_full_off: Warming up for 500.00 ms
+
+Warning: Unable to complete 30 samples in 2.0s. You may wish to increase target time to 123.2s, or reduce sample count to 10.
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_full_off: Collecting 30 samples in estimated 123.16 s (30 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_full_off: Analyzing
+empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_full_off
+                        time:   [3.4558 s 3.4897 s 3.5250 s]
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high mild
+BENCH_CASE round=1 execute_range_n/n1600_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_compact_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_compact_on: Collecting 30 samples in estimated 3.1494 s (60 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_compact_on: Analyzing
+empty_partition_baseline/execute_range_n/n1600_interleaved_cyclic_compact_on
+                        time:   [48.362 ms 49.583 ms 51.265 ms]
+Found 4 outliers among 30 measurements (13.33%)
+  3 (10.00%) high mild
+  1 (3.33%) high severe
+BENCH_CASE round=1 plan_build_drop/n1600_contiguous_cyclic_compact_na
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_contiguous_cyclic_compact_na
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_contiguous_cyclic_compact_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_contiguous_cyclic_compact_na: Collecting 30 samples in estimated 2.0015 s (32k iterations)
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_contiguous_cyclic_compact_na: Analyzing
+empty_partition_baseline/plan_build_drop/n1600_contiguous_cyclic_compact_na
+                        time:   [62.851 µs 62.981 µs 63.139 µs]
+Found 3 outliers among 30 measurements (10.00%)
+  1 (3.33%) high mild
+  2 (6.67%) high severe
+BENCH_CASE round=1 stats_loop/n1600_contiguous_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_loop/n1600_contiguous_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_loop/n1600_contiguous_cyclic_compact_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_loop/n1600_contiguous_cyclic_compact_na: Collecting 30 samples in estimated 2.0015 s (8760 iterations)
+Benchmarking empty_partition_baseline/stats_loop/n1600_contiguous_cyclic_compact_na: Analyzing
+empty_partition_baseline/stats_loop/n1600_contiguous_cyclic_compact_na
+                        time:   [227.67 µs 228.22 µs 228.98 µs]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high severe
+BENCH_CASE round=1 stats_batch/n1600_contiguous_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_batch/n1600_contiguous_cyclic_compact_na
+Benchmarking empty_partition_baseline/stats_batch/n1600_contiguous_cyclic_compact_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_batch/n1600_contiguous_cyclic_compact_na: Collecting 30 samples in estimated 2.0006 s (10k iterations)
+Benchmarking empty_partition_baseline/stats_batch/n1600_contiguous_cyclic_compact_na: Analyzing
+empty_partition_baseline/stats_batch/n1600_contiguous_cyclic_compact_na
+                        time:   [188.92 µs 189.37 µs 189.97 µs]
+Found 2 outliers among 30 measurements (6.67%)
+  1 (3.33%) high mild
+  1 (3.33%) high severe
+BENCH_CASE round=1 plan_build_drop/n1600_contiguous_cyclic_full_na
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_contiguous_cyclic_full_na
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_contiguous_cyclic_full_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_contiguous_cyclic_full_na: Collecting 30 samples in estimated 2.0144 s (2640 iterations)
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_contiguous_cyclic_full_na: Analyzing
+empty_partition_baseline/plan_build_drop/n1600_contiguous_cyclic_full_na
+                        time:   [756.56 µs 756.98 µs 757.40 µs]
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high mild
+BENCH_CASE round=1 stats_loop/n1600_contiguous_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_loop/n1600_contiguous_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_loop/n1600_contiguous_cyclic_full_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_loop/n1600_contiguous_cyclic_full_na: Collecting 30 samples in estimated 2.2112 s (300 iterations)
+Benchmarking empty_partition_baseline/stats_loop/n1600_contiguous_cyclic_full_na: Analyzing
+empty_partition_baseline/stats_loop/n1600_contiguous_cyclic_full_na
+                        time:   [7.3087 ms 7.3400 ms 7.3732 ms]
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high mild
+BENCH_CASE round=1 stats_batch/n1600_contiguous_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_batch/n1600_contiguous_cyclic_full_na
+Benchmarking empty_partition_baseline/stats_batch/n1600_contiguous_cyclic_full_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_batch/n1600_contiguous_cyclic_full_na: Collecting 30 samples in estimated 2.0090 s (5460 iterations)
+Benchmarking empty_partition_baseline/stats_batch/n1600_contiguous_cyclic_full_na: Analyzing
+empty_partition_baseline/stats_batch/n1600_contiguous_cyclic_full_na
+                        time:   [364.77 µs 365.35 µs 366.08 µs]
+Found 2 outliers among 30 measurements (6.67%)
+  1 (3.33%) high mild
+  1 (3.33%) high severe
+BENCH_CASE round=1 execute_coalesce/n1600_contiguous_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_compact_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_compact_off: Collecting 30 samples in estimated 2.0368 s (1650 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_compact_off: Analyzing
+empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_compact_off
+                        time:   [1.0542 ms 1.0797 ms 1.1120 ms]
+Found 5 outliers among 30 measurements (16.67%)
+  5 (16.67%) high severe
+BENCH_CASE round=1 execute_coalesce/n1600_contiguous_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_full_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_full_on: Collecting 30 samples in estimated 2.0298 s (780 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_full_on: Analyzing
+empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_full_on
+                        time:   [2.0179 ms 2.0634 ms 2.1132 ms]
+BENCH_CASE round=1 execute_coalesce/n1600_contiguous_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_full_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_full_off: Collecting 30 samples in estimated 2.3809 s (90 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_full_off: Analyzing
+empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_full_off
+                        time:   [25.652 ms 25.968 ms 26.320 ms]
+Found 3 outliers among 30 measurements (10.00%)
+  3 (10.00%) high mild
+BENCH_CASE round=1 execute_coalesce/n1600_contiguous_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_compact_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_compact_on: Collecting 30 samples in estimated 2.0149 s (1440 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_compact_on: Analyzing
+empty_partition_baseline/execute_coalesce/n1600_contiguous_cyclic_compact_on
+                        time:   [1.2782 ms 1.3026 ms 1.3298 ms]
+BENCH_CASE round=1 execute_hash16/n1600_contiguous_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_compact_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_compact_off: Collecting 30 samples in estimated 2.0323 s (510 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_compact_off: Analyzing
+empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_compact_off
+                        time:   [3.3898 ms 3.4837 ms 3.6005 ms]
+Found 5 outliers among 30 measurements (16.67%)
+  1 (3.33%) high mild
+  4 (13.33%) high severe
+BENCH_CASE round=1 execute_hash16/n1600_contiguous_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_full_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_full_on: Collecting 30 samples in estimated 2.0245 s (390 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_full_on: Analyzing
+empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_full_on
+                        time:   [4.4541 ms 4.5462 ms 4.6590 ms]
+Found 5 outliers among 30 measurements (16.67%)
+  1 (3.33%) high mild
+  4 (13.33%) high severe
+BENCH_CASE round=1 execute_hash16/n1600_contiguous_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_full_off: Warming up for 500.00 ms
+
+Warning: Unable to complete 30 samples in 2.0s. You may wish to increase target time to 3.8s, or reduce sample count to 10.
+Benchmarking empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_full_off: Collecting 30 samples in estimated 3.8328 s (30 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_full_off: Analyzing
+empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_full_off
+                        time:   [126.69 ms 127.24 ms 127.86 ms]
+BENCH_CASE round=1 execute_hash16/n1600_contiguous_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_compact_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_compact_on: Collecting 30 samples in estimated 2.0960 s (540 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_compact_on: Analyzing
+empty_partition_baseline/execute_hash16/n1600_contiguous_cyclic_compact_on
+                        time:   [3.6702 ms 3.7273 ms 3.7921 ms]
+Found 6 outliers among 30 measurements (20.00%)
+  1 (3.33%) high mild
+  5 (16.67%) high severe
+BENCH_CASE round=1 execute_range_n/n1600_contiguous_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_compact_off
+Benchmarking empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_compact_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_compact_off: Collecting 30 samples in estimated 3.0109 s (60 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_compact_off: Analyzing
+empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_compact_off
+                        time:   [49.486 ms 49.873 ms 50.323 ms]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high mild
+BENCH_CASE round=1 execute_range_n/n1600_contiguous_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_full_on
+Benchmarking empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_full_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_full_on: Collecting 30 samples in estimated 3.1560 s (60 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_full_on: Analyzing
+empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_full_on
+                        time:   [50.161 ms 50.643 ms 51.142 ms]
+BENCH_CASE round=1 execute_range_n/n1600_contiguous_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_full_off
+Benchmarking empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_full_off: Warming up for 500.00 ms
+
+Warning: Unable to complete 30 samples in 2.0s. You may wish to increase target time to 114.8s, or reduce sample count to 10.
+Benchmarking empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_full_off: Collecting 30 samples in estimated 114.85 s (30 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_full_off: Analyzing
+empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_full_off
+                        time:   [3.4588 s 3.4871 s 3.5178 s]
+Found 2 outliers among 30 measurements (6.67%)
+  1 (3.33%) low mild
+  1 (3.33%) high severe
+BENCH_CASE round=1 execute_range_n/n1600_contiguous_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_compact_on
+Benchmarking empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_compact_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_compact_on: Collecting 30 samples in estimated 3.1813 s (60 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_compact_on: Analyzing
+empty_partition_baseline/execute_range_n/n1600_contiguous_cyclic_compact_on
+                        time:   [49.943 ms 50.817 ms 51.734 ms]
+BENCH_CASE round=1 plan_build_drop/n1600_interleaved_shuffled_compact_na
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_interleaved_shuffled_compact_na
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_interleaved_shuffled_compact_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_interleaved_shuffled_compact_na: Collecting 30 samples in estimated 2.0018 s (32k iterations)
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_interleaved_shuffled_compact_na: Analyzing
+empty_partition_baseline/plan_build_drop/n1600_interleaved_shuffled_compact_na
+                        time:   [62.765 µs 62.782 µs 62.800 µs]
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high mild
+BENCH_CASE round=1 stats_loop/n1600_interleaved_shuffled_compact_na
+Benchmarking empty_partition_baseline/stats_loop/n1600_interleaved_shuffled_compact_na
+Benchmarking empty_partition_baseline/stats_loop/n1600_interleaved_shuffled_compact_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_loop/n1600_interleaved_shuffled_compact_na: Collecting 30 samples in estimated 2.0054 s (8760 iterations)
+Benchmarking empty_partition_baseline/stats_loop/n1600_interleaved_shuffled_compact_na: Analyzing
+empty_partition_baseline/stats_loop/n1600_interleaved_shuffled_compact_na
+                        time:   [228.68 µs 228.77 µs 228.86 µs]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high mild
+BENCH_CASE round=1 stats_batch/n1600_interleaved_shuffled_compact_na
+Benchmarking empty_partition_baseline/stats_batch/n1600_interleaved_shuffled_compact_na
+Benchmarking empty_partition_baseline/stats_batch/n1600_interleaved_shuffled_compact_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_batch/n1600_interleaved_shuffled_compact_na: Collecting 30 samples in estimated 2.0031 s (11k iterations)
+Benchmarking empty_partition_baseline/stats_batch/n1600_interleaved_shuffled_compact_na: Analyzing
+empty_partition_baseline/stats_batch/n1600_interleaved_shuffled_compact_na
+                        time:   [187.63 µs 188.06 µs 188.63 µs]
+Found 3 outliers among 30 measurements (10.00%)
+  2 (6.67%) high mild
+  1 (3.33%) high severe
+BENCH_CASE round=1 plan_build_drop/n1600_interleaved_shuffled_full_na
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_interleaved_shuffled_full_na
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_interleaved_shuffled_full_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_interleaved_shuffled_full_na: Collecting 30 samples in estimated 2.0016 s (2610 iterations)
+Benchmarking empty_partition_baseline/plan_build_drop/n1600_interleaved_shuffled_full_na: Analyzing
+empty_partition_baseline/plan_build_drop/n1600_interleaved_shuffled_full_na
+                        time:   [761.89 µs 762.46 µs 763.02 µs]
+Found 2 outliers among 30 measurements (6.67%)
+  1 (3.33%) low mild
+  1 (3.33%) high mild
+BENCH_CASE round=1 stats_loop/n1600_interleaved_shuffled_full_na
+Benchmarking empty_partition_baseline/stats_loop/n1600_interleaved_shuffled_full_na
+Benchmarking empty_partition_baseline/stats_loop/n1600_interleaved_shuffled_full_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_loop/n1600_interleaved_shuffled_full_na: Collecting 30 samples in estimated 2.1493 s (270 iterations)
+Benchmarking empty_partition_baseline/stats_loop/n1600_interleaved_shuffled_full_na: Analyzing
+empty_partition_baseline/stats_loop/n1600_interleaved_shuffled_full_na
+                        time:   [7.7659 ms 7.8507 ms 7.9429 ms]
+BENCH_CASE round=1 stats_batch/n1600_interleaved_shuffled_full_na
+Benchmarking empty_partition_baseline/stats_batch/n1600_interleaved_shuffled_full_na
+Benchmarking empty_partition_baseline/stats_batch/n1600_interleaved_shuffled_full_na: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/stats_batch/n1600_interleaved_shuffled_full_na: Collecting 30 samples in estimated 2.0037 s (5400 iterations)
+Benchmarking empty_partition_baseline/stats_batch/n1600_interleaved_shuffled_full_na: Analyzing
+empty_partition_baseline/stats_batch/n1600_interleaved_shuffled_full_na
+                        time:   [369.30 µs 369.48 µs 369.66 µs]
+BENCH_CASE round=1 execute_coalesce/n1600_interleaved_shuffled_compact_off
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_compact_off
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_compact_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_compact_off: Collecting 30 samples in estimated 2.0047 s (1560 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_compact_off: Analyzing
+empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_compact_off
+                        time:   [1.1142 ms 1.1395 ms 1.1697 ms]
+Found 4 outliers among 30 measurements (13.33%)
+  3 (10.00%) high mild
+  1 (3.33%) high severe
+BENCH_CASE round=1 execute_coalesce/n1600_interleaved_shuffled_full_on
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_full_on
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_full_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_full_on: Collecting 30 samples in estimated 2.0595 s (780 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_full_on: Analyzing
+empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_full_on
+                        time:   [2.0572 ms 2.0974 ms 2.1421 ms]
+Found 3 outliers among 30 measurements (10.00%)
+  3 (10.00%) high mild
+BENCH_CASE round=1 execute_coalesce/n1600_interleaved_shuffled_full_off
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_full_off
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_full_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_full_off: Collecting 30 samples in estimated 2.5135 s (90 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_full_off: Analyzing
+empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_full_off
+                        time:   [26.456 ms 26.707 ms 27.020 ms]
+Found 3 outliers among 30 measurements (10.00%)
+  2 (6.67%) high mild
+  1 (3.33%) high severe
+BENCH_CASE round=1 execute_coalesce/n1600_interleaved_shuffled_compact_on
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_compact_on
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_compact_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_compact_on: Collecting 30 samples in estimated 2.0306 s (1380 iterations)
+Benchmarking empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_compact_on: Analyzing
+empty_partition_baseline/execute_coalesce/n1600_interleaved_shuffled_compact_on
+                        time:   [1.3195 ms 1.3478 ms 1.3793 ms]
+Found 5 outliers among 30 measurements (16.67%)
+  5 (16.67%) high mild
+BENCH_CASE round=1 execute_hash16/n1600_interleaved_shuffled_compact_off
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_compact_off
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_compact_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_compact_off: Collecting 30 samples in estimated 2.0533 s (570 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_compact_off: Analyzing
+empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_compact_off
+                        time:   [3.2064 ms 3.2641 ms 3.3305 ms]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high mild
+BENCH_CASE round=1 execute_hash16/n1600_interleaved_shuffled_full_on
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_full_on
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_full_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_full_on: Collecting 30 samples in estimated 2.0363 s (390 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_full_on: Analyzing
+empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_full_on
+                        time:   [4.2566 ms 4.3389 ms 4.4295 ms]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high mild
+BENCH_CASE round=1 execute_hash16/n1600_interleaved_shuffled_full_off
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_full_off
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_full_off: Warming up for 500.00 ms
+
+Warning: Unable to complete 30 samples in 2.0s. You may wish to increase target time to 3.9s, or reduce sample count to 10.
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_full_off: Collecting 30 samples in estimated 3.8630 s (30 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_full_off: Analyzing
+empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_full_off
+                        time:   [126.78 ms 127.46 ms 128.19 ms]
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high mild
+BENCH_CASE round=1 execute_hash16/n1600_interleaved_shuffled_compact_on
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_compact_on
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_compact_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_compact_on: Collecting 30 samples in estimated 2.0922 s (570 iterations)
+Benchmarking empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_compact_on: Analyzing
+empty_partition_baseline/execute_hash16/n1600_interleaved_shuffled_compact_on
+                        time:   [3.4327 ms 3.4934 ms 3.5632 ms]
+Found 6 outliers among 30 measurements (20.00%)
+  3 (10.00%) high mild
+  3 (10.00%) high severe
+BENCH_CASE round=1 execute_range_n/n1600_interleaved_shuffled_compact_off
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_compact_off
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_compact_off: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_compact_off: Collecting 30 samples in estimated 3.0105 s (60 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_compact_off: Analyzing
+empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_compact_off
+                        time:   [49.625 ms 50.020 ms 50.450 ms]
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high mild
+BENCH_CASE round=1 execute_range_n/n1600_interleaved_shuffled_full_on
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_full_on
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_full_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_full_on: Collecting 30 samples in estimated 3.0932 s (60 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_full_on: Analyzing
+empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_full_on
+                        time:   [50.855 ms 51.334 ms 51.837 ms]
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) low mild
+BENCH_CASE round=1 execute_range_n/n1600_interleaved_shuffled_full_off
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_full_off
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_full_off: Warming up for 500.00 ms
+
+Warning: Unable to complete 30 samples in 2.0s. You may wish to increase target time to 110.5s, or reduce sample count to 10.
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_full_off: Collecting 30 samples in estimated 110.47 s (30 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_full_off: Analyzing
+empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_full_off
+                        time:   [3.4016 s 3.4296 s 3.4604 s]
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high mild
+BENCH_CASE round=1 execute_range_n/n1600_interleaved_shuffled_compact_on
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_compact_on
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_compact_on: Warming up for 500.00 ms
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_compact_on: Collecting 30 samples in estimated 3.1718 s (60 iterations)
+Benchmarking empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_compact_on: Analyzing
+empty_partition_baseline/execute_range_n/n1600_interleaved_shuffled_compact_on
+                        time:   [50.788 ms 51.749 ms 52.898 ms]
+Found 6 outliers among 30 measurements (20.00%)
+  3 (10.00%) high mild
+  3 (10.00%) high severe
+
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2998 filtered out; finished in 658.54s
+

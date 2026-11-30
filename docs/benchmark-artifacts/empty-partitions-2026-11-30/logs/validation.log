@@ -1,0 +1,12 @@
+
+running 1 test
+test repartition::empty_partition_baseline_bench::empty_partition_baseline_validation ... validated n0016_interleaved_cyclic: identical output rows, buckets and fingerprints; correct empty statistics and leaf counts
+validated n0160_interleaved_cyclic: identical output rows, buckets and fingerprints; correct empty statistics and leaf counts
+validated n0800_interleaved_cyclic: identical output rows, buckets and fingerprints; correct empty statistics and leaf counts
+validated n1600_interleaved_cyclic: identical output rows, buckets and fingerprints; correct empty statistics and leaf counts
+validated n1600_contiguous_cyclic: identical output rows, buckets and fingerprints; correct empty statistics and leaf counts
+validated n1600_interleaved_shuffled: identical output rows, buckets and fingerprints; correct empty statistics and leaf counts
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2998 filtered out; finished in 14.33s
+

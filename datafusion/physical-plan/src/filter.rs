@@ -370,7 +370,6 @@ impl FilterExec {
                     empty_column_statistics();
                     input_stats.column_statistics.len()
                 ],
-                ..Default::default()
             });
         }
         let null_check = null_check_column(predicate);

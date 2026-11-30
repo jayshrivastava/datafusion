@@ -77,6 +77,9 @@ use parking_lot::Mutex;
 mod distributor_channels;
 mod range;
 
+#[cfg(test)]
+mod empty_partition_baseline_bench;
+
 use range::RangeRouter;
 use std::hash::{Hash, Hasher};
 
@@ -5346,11 +5349,11 @@ mod test {
     #[tokio::test(flavor = "multi_thread", worker_threads = 8)]
     async fn bench_empty_partition_sweep() -> Result<()> {
         use std::sync::atomic::{AtomicUsize, Ordering};
-        use std::time::Instant;
 
         use arrow::array::Int64Array;
         use arrow::datatypes::Field;
         use datafusion_common::NullEquality;
+        use datafusion_common::instant::Instant;
         use datafusion_expr::{JoinType, Operator};
         use datafusion_physical_expr::expressions::{BinaryExpr, col, lit};
 

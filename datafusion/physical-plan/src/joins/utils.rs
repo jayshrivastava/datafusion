@@ -478,7 +478,6 @@ pub(crate) fn estimate_join_statistics(
             num_rows: Precision::Exact(0),
             total_byte_size: Precision::Exact(0),
             column_statistics: Statistics::unknown_column(schema),
-            ..Default::default()
         });
     }
 

@@ -1,0 +1,143 @@
+[
+  {
+    "name": "validation",
+    "command": [
+      "taskset",
+      "-c",
+      "8-15",
+      "/instance_storage/bits_cache/empty-partition-benchmark-20261130/target/release-nonlto/deps/datafusion_physical_plan-1e8d8a654726e38b",
+      "repartition::empty_partition_baseline_bench::empty_partition_baseline_validation",
+      "--exact",
+      "--nocapture",
+      "--test-threads=1",
+      "--ignored"
+    ],
+    "environment_overrides": {
+      "EMPTY_PARTITION_VALIDATION_JSON": "/instance_storage/bits_cache/empty-partition-benchmark-20261130/artifacts/validation.json"
+    },
+    "started_utc": "2026-11-30T16:32:15.525126+00:00",
+    "loadavg_start": "3.56 4.37 3.32 4/3498 215482",
+    "returncode": 0,
+    "elapsed_seconds": 14.339964403000522,
+    "finished_utc": "2026-11-30T16:32:29.865508+00:00"
+  },
+  {
+    "name": "smoke",
+    "command": [
+      "taskset",
+      "-c",
+      "8-15",
+      "/instance_storage/bits_cache/empty-partition-benchmark-20261130/target/release-nonlto/deps/datafusion_physical_plan-1e8d8a654726e38b",
+      "repartition::empty_partition_baseline_bench::empty_partition_baseline_criterion",
+      "--exact",
+      "--nocapture",
+      "--test-threads=1",
+      "--ignored"
+    ],
+    "environment_overrides": {
+      "EMPTY_PARTITION_CRITERION_DIR": "/instance_storage/bits_cache/empty-partition-benchmark-20261130/criterion/smoke",
+      "EMPTY_PARTITION_FILTER": "n0016",
+      "EMPTY_PARTITION_SAMPLES": "10",
+      "EMPTY_PARTITION_WARMUP_MS": "100",
+      "EMPTY_PARTITION_MEASUREMENT_MS": "100"
+    },
+    "started_utc": "2026-11-30T16:32:29.866032+00:00",
+    "loadavg_start": "3.21 4.26 3.30 4/3474 217510",
+    "returncode": 0,
+    "elapsed_seconds": 4.641172454000298,
+    "finished_utc": "2026-11-30T16:32:34.507642+00:00"
+  },
+  {
+    "name": "original-sweep-no-tests-selected",
+    "command": [
+      "taskset",
+      "-c",
+      "8-15",
+      "/instance_storage/bits_cache/empty-partition-benchmark-20261130/target/release-nonlto/deps/datafusion_physical_plan-1e8d8a654726e38b",
+      "repartition::tests::bench_empty_partition_sweep",
+      "--exact",
+      "--nocapture",
+      "--test-threads=1"
+    ],
+    "environment_overrides": {},
+    "started_utc": "2026-11-30T16:32:34.514716+00:00",
+    "loadavg_start": "3.84 4.37 3.34 4/3479 218188",
+    "returncode": 0,
+    "elapsed_seconds": 0.007372961999863037,
+    "finished_utc": "2026-11-30T16:32:34.522552+00:00",
+    "selected_tests": 0,
+    "used_for_results": false
+  },
+  {
+    "name": "round1",
+    "command": [
+      "taskset",
+      "-c",
+      "8-15",
+      "/instance_storage/bits_cache/empty-partition-benchmark-20261130/target/release-nonlto/deps/datafusion_physical_plan-1e8d8a654726e38b",
+      "repartition::empty_partition_baseline_bench::empty_partition_baseline_criterion",
+      "--exact",
+      "--nocapture",
+      "--test-threads=1",
+      "--ignored"
+    ],
+    "environment_overrides": {
+      "EMPTY_PARTITION_CRITERION_DIR": "/instance_storage/bits_cache/empty-partition-benchmark-20261130/criterion/round1",
+      "EMPTY_PARTITION_ROUND": "1",
+      "EMPTY_PARTITION_SAMPLES": "30",
+      "EMPTY_PARTITION_WARMUP_MS": "500",
+      "EMPTY_PARTITION_MEASUREMENT_MS": "2000"
+    },
+    "started_utc": "2026-11-30T16:32:34.522978+00:00",
+    "loadavg_start": "3.84 4.37 3.34 4/3479 218189",
+    "returncode": 0,
+    "elapsed_seconds": 658.5609249259996,
+    "finished_utc": "2026-11-30T16:43:33.084243+00:00"
+  },
+  {
+    "name": "round2",
+    "command": [
+      "taskset",
+      "-c",
+      "8-15",
+      "/instance_storage/bits_cache/empty-partition-benchmark-20261130/target/release-nonlto/deps/datafusion_physical_plan-1e8d8a654726e38b",
+      "repartition::empty_partition_baseline_bench::empty_partition_baseline_criterion",
+      "--exact",
+      "--nocapture",
+      "--test-threads=1",
+      "--ignored"
+    ],
+    "environment_overrides": {
+      "EMPTY_PARTITION_CRITERION_DIR": "/instance_storage/bits_cache/empty-partition-benchmark-20261130/criterion/round2",
+      "EMPTY_PARTITION_ROUND": "2",
+      "EMPTY_PARTITION_SAMPLES": "30",
+      "EMPTY_PARTITION_WARMUP_MS": "500",
+      "EMPTY_PARTITION_MEASUREMENT_MS": "2000"
+    },
+    "started_utc": "2026-11-30T16:43:33.117483+00:00",
+    "loadavg_start": "9.05 6.15 4.43 3/3467 309200",
+    "returncode": 0,
+    "elapsed_seconds": 653.4968273089999,
+    "finished_utc": "2026-11-30T16:54:26.614814+00:00"
+  },
+  {
+    "name": "original-sweep",
+    "command": [
+      "taskset",
+      "-c",
+      "8-15",
+      "/instance_storage/bits_cache/empty-partition-benchmark-20261130/target/release-nonlto/deps/datafusion_physical_plan-1e8d8a654726e38b",
+      "repartition::test::bench_empty_partition_sweep",
+      "--exact",
+      "--nocapture",
+      "--test-threads=1"
+    ],
+    "started_utc": "2026-11-30T16:54:36.150418+00:00",
+    "loadavg_start": "5.38 5.35 4.82 4/3472 400462",
+    "returncode": 0,
+    "selected_tests": 1,
+    "used_for_results": true,
+    "elapsed_seconds": 22.667114250999475,
+    "finished_utc": "2026-11-30T16:54:58.817912+00:00"
+  }
+]
